@@ -1,0 +1,95 @@
+condition,court_cop_status,time_at_court_one_min,time_at_cop_min,cop_latency_time_min
+untethered,copulated,0.90,23.70,22.80
+untethered,copulated,0.55,17.38,16.83
+untethered,copulated,13.55,13.63,0.08
+untethered,copulated,1.95,27.47,25.52
+untethered,copulated,21.65,23.10,1.45
+untethered,copulated,4.23,7.30,3.07
+untethered,copulated,14.48,16.97,2.48
+untethered,copulated,0.13,25.03,24.90
+untethered,copulated,0.25,6.85,6.60
+untethered,copulated,0.37,13.63,13.27
+untethered,copulated,0.98,6.87,5.88
+untethered,copulated,4.92,7.00,2.08
+untethered,copulated,0.10,1.98,1.88
+untethered,copulated,7.60,9.00,1.30
+untethered,copulated,2.50,7.05,4.55
+untethered,copulated,0.53,2.07,1.53
+untethered,copulated,0.08,2.45,2.37
+untethered,copulated,0.17,9.35,9.18
+untethered,copulated,1.20,2.58,1.38
+untethered,copulated,2.85,4.40,1.55
+untethered,copulated,20.28,22.73,2.45
+untethered,copulated,2.02,7.88,5.87
+untethered,copulated,0.93,4.73,3.80
+untethered,copulated,1.25,3.90,2.65
+untethered,copulated,3.18,15.47,12.28
+untethered,copulated,3.67,5.93,2.27
+untethered,copulated,0.02,7.65,7.63
+untethered,copulated,9.67,12.37,2.70
+tethered,copulated,3.78,18.88,15.10
+tethered,copulated,3.00,17.13,14.13
+tethered,copulated,4.92,7.55,2.63
+tethered,copulated,1.23,19.83,18.60
+tethered,copulated,12.32,15.63,3.32
+tethered,copulated,2.02,13.45,11.43
+tethered,copulated,7.20,17.35,10.15
+tethered,copulated,8.45,17.47,9.02
+tethered,copulated,7.63,15.93,8.30
+tethered,copulated,6.25,14.63,8.38
+tethered,copulated,0.17,12.00,11.83
+tethered,copulated,8.20,9.87,1.67
+tethered,copulated,8.45,18.42,9.97
+tethered,copulated,9.73,20.33,10.60
+tethered,copulated,8.25,27.72,19.47
+tethered,copulated,2.17,23.07,20.90
+tethered,copulated,8.03,12.72,4.68
+untethered,court only,16.00,,
+untethered,court only,12.13,,
+untethered,court only,2.63,,
+untethered,court only,0.65,,
+untethered,court only,2.50,,
+untethered,court only,3.88,,
+untethered,court only,2.32,,
+untethered,court only,10.78,,
+untethered,court only,2.50,,
+untethered,court only,2.40,,
+untethered,court only,22.40,,
+untethered,court only,0.18,,
+untethered,court only,0.93,,
+untethered,court only,4.12,,
+untethered,court only,10.30,,
+untethered,court only,5.38,,
+untethered,court only,1.43,,
+untethered,court only,12.62,,
+untethered,court only,7.20,,
+untethered,court only,4.78,,
+tethered,court only,0.70,,
+tethered,court only,5.82,,
+tethered,court only,28.65,,
+tethered,court only,4.08,,
+tethered,court only,0.88,,
+tethered,court only,2.52,,
+tethered,court only,26.33,,
+tethered,court only,5.72,,
+tethered,court only,3.45,,
+tethered,court only,2.63,,
+tethered,court only,2.47,,
+tethered,court only,8.30,,
+tethered,court only,7.40,,
+tethered,court only,0.95,,
+tethered,court only,26.28,,
+tethered,court only,8.35,,
+tethered,court only,0.02,,
+tethered,court only,7.92,,
+tethered,court only,20.15,,
+tethered,court only,4.60,,
+tethered,court only,2.60,,
+tethered,court only,0.03,,
+tethered,court only,0.57,,
+tethered,court only,3.62,,
+tethered,court only,6.72,,
+tethered,court only,1.57,,
+tethered,court only,1.78,,
+tethered,court only,21.65,,
+tethered,court only,4.60,,
